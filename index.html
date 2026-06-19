@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>patient Registration form</title>
+</head>
+<body>
+    <h1>patient registration Form</h1>
+    <p>patient should fill in their details below</p>
+    <form class="aligned form"
+        <label for="fname">Name:</label>
+        <input type="text" id="name" name="fname" required>
+        <br><br>
+        <label for="emailaddress">Email:</label>
+        <input type="email" id="email" name="emailaddress" required>
+        <br><br>
+        <label for="phone number">Phone:</label>
+        <input type="tel" id="phone" name="phone number">
+        <br><br>
+        <label for="Date of birth">Date of birth:</label>
+        <input type="date" id="dob" name="Date of birth">
+        <br><br>
+        <label for="gender">Gender:</label>         
+        <input type="radio" id="male" name="gender" value="male">   
+        <label for="male">Male</label   >
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>  
+        <input type="radio" id="other" name="   gender" value="other">      
+        <label for="other">Other</label>               
+        <fieldset>
+            <legend>Service Required</legend>
+            <input type="checkbox" id="general" name="service" value="general">
+            <label for="general">General Consultation</label><br>   
+            <input type="checkbox" id="laboratory" name="service" value="laboratory">
+            <label for="laboratory">Laboratory Test</label><br>
+            <input type="checkbox" id="pharmacy" name="service" value="pharmacy">
+            <label for="pharmacy">Pharmacy</label><br> 
+            <>
+        </fieldset>
+
+            <label for="residence">C.O.R:</label>
+            <select id="county of residence" name="residence">
+                <option value="option1">MOMBASA</option>
+                <option value="option2">NAIROBI</option>
+                <option value="option3">KIAMBU</option>
+                <option value="option4">MERU</option>
+            </select>
+        </fieldset>
+        <br><br>    
+        <label for="comments">Comments:</label>
+        <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+        </Fieldset>
+        <br><br>     
+        <button type="submit">Submit</button>       
+        <button type="reset">Reset</button> 
+
+        </fieldset>
+    </form>
+</body>
+</html>
